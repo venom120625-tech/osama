@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+python-multipart
+python-docx
+PyMuPDF
+pydantic
+
+numpy
+pandas
+scikit-learn==1.9.0  # the bundled models were trained with 1.9.0
+joblib
+
+reportlab
+openpyxl
+
+matplotlib
+
+python-dotenv
+pyjwt[crypto]
+email-validator
+psycopg[binary]

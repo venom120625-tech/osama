@@ -1,0 +1,8 @@
+# Written by deploy.sh: publishes the backend API and the database on the ports chosen at deploy time.
+services:
+  db:
+    ports:
+      - "${DB_BIND:-127.0.0.1}:${DB_PORT}:5432"
+  backend:
+    ports:
+      - "${BACKEND_PORT}:8000"

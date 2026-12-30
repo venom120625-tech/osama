@@ -1,0 +1,182 @@
+NDMA Jobs Portal - project structure (/home/omado/ndma-jobs-portal)
+
+Request flow
+  Browser -> web (nginx, port 3001) -> /api, /ml -> backend (FastAPI, port 9000) -> db (PostgreSQL 17, port 5433)
+
+ndma-jobs-portal/
+├── docker-compose.yml         Services: db (PostgreSQL), backend (FastAPI), web (nginx + React)
+├── compose.standalone.yml     Port mapping for this machine (written by deploy.sh)
+├── .env                       Settings and secrets (private)
+├── backend/                   API server - Python 3.11, FastAPI
+│   ├── app.py                 Entry point: middleware (CORS), routers, startup
+│   ├── auth/                  Database layer and schema, users, JWT sign-in security
+│   ├── routes/                HTTP endpoints: auth (email code, Google), users, advertisements
+│   │                          and posts, candidate profile, applications, messaging, screening
+│   ├── services/              Business logic: secure file storage, NDMA form PDF,
+│   │                          eligibility checks, email notifications
+│   ├── models/, utils/        CV screening models and helpers
+│   ├── tests/                 Automated tests (pytest)
+│   ├── requirements.txt       Python dependencies
+│   └── Dockerfile             Backend image
+├── frontend/                  Web application - React, TypeScript, Vite, Tailwind
+│   ├── src/pages/             Screens: HR workspace; candidate/ = candidate portal
+│   ├── src/components/        Shared UI (forms, dialogs, layout)
+│   ├── src/lib/, services/    API clients, form rules, local workspace store
+│   ├── public/                Static files (logo)
+│   ├── nginx.conf             Web server and reverse proxy (/api and /ml -> backend)
+│   ├── package.json           Node dependencies
+│   └── Dockerfile             Build (npm ci, vite build) and nginx image
+├── data/                      Persistent data, kept across re-deploys
+│   ├── postgres/              Database files
+│   ├── NDMA_CV_SCREENING/     Uploaded CVs, NDMA forms and documents
+│   └── logs/, reports/
+└── backups/                   Database backups (.sql.gz) taken from the VM
+
+Full file list
+  backend/app.py
+  backend/auth/db.py
+  backend/auth/__init__.py
+  backend/auth/security.py
+  backend/Dockerfile
+  backend/.dockerignore
+  backend/.env.example
+  backend/models/domain_classifier.pkl
+  backend/models/.gitkeep
+  backend/models/tfidf_vectorizer.pkl
+  backend/.pytest_cache/CACHEDIR.TAG
+  backend/.pytest_cache/.gitignore
+  backend/.pytest_cache/README.md
+  backend/.pytest_cache/v/cache/lastfailed
+  backend/.pytest_cache/v/cache/nodeids
+  backend/reports/.gitkeep
+  backend/requirements.txt
+  backend/reset_password.py
+  backend/routes/advertisement_routes.py
+  backend/routes/analysis.py
+  backend/routes/assistant_routes.py
+  backend/routes/auth_routes.py
+  backend/routes/candidates_routes.py
+  backend/routes/engagement_routes.py
+  backend/routes/evaluation.py
+  backend/routes/__init__.py
+  backend/routes/portal_routes.py
+  backend/routes/profile_routes.py
+  backend/routes/ranking.py
+  backend/routes/reports.py
+  backend/routes/settings.py
+  backend/routes/upload.py
+  backend/routes/users_routes.py
+  backend/services/__init__.py
+  backend/services/ndma_form.py
+  backend/services/notifier.py
+  backend/services/profile_form.py
+  backend/services/storage.py
+  backend/tests/helpers.py
+  backend/tests/test_advertisements.py
+  backend/tests/test_assistant_eval.py
+  backend/tests/test_auth.py
+  backend/tests/test_engagement.py
+  backend/utils/ats_score.py
+  backend/utils/domain_classifier.py
+  backend/utils/feedback.py
+  backend/utils/hallucination.py
+  backend/utils/__init__.py
+  backend/utils/logger.py
+  backend/utils/parser.py
+  backend/utils/preprocessing.py
+  backend/utils/report_generator.py
+  backend/utils/similarity.py
+  backend/utils/skill_matcher.py
+  frontend/Dockerfile
+  frontend/.dockerignore
+  frontend/.gitignore
+  frontend/index.html
+  frontend/nginx.conf
+  frontend/package.json
+  frontend/package-lock.json
+  frontend/postcss.config.js
+  frontend/public/login-bg.jpg
+  frontend/public/login-bg.mp4
+  frontend/public/ndma_logo.png
+  frontend/scripts/fixtures/ndmaPosts.ts
+  frontend/scripts/fixtures/ndma-vacancies.txt
+  frontend/scripts/test-appsync.mts
+  frontend/scripts/test-engine.mts
+  frontend/scripts/test-form.mts
+  frontend/scripts/test-jobpdf.mts
+  frontend/scripts/test-jobpdf-table.mts
+  frontend/scripts/test-redflags.mts
+  frontend/scripts/test-weights.mts
+  frontend/src/App.tsx
+  frontend/src/components/AiEvaluationPanel.tsx
+  frontend/src/components/ApplicationEngageModal.tsx
+  frontend/src/components/ApplyDialog.tsx
+  frontend/src/components/AppsProvider.tsx
+  frontend/src/components/AuthShell.tsx
+  frontend/src/components/Brand.tsx
+  frontend/src/components/CandidateCard.tsx
+  frontend/src/components/CandidateModal.tsx
+  frontend/src/components/CvPreviewModal.tsx
+  frontend/src/components/CvPreview.tsx
+  frontend/src/components/GoogleSignInButton.tsx
+  frontend/src/components/layout/MainLayout.tsx
+  frontend/src/components/layout/Navbar.tsx
+  frontend/src/components/layout/Sidebar.tsx
+  frontend/src/components/NdmaFormModal.tsx
+  frontend/src/components/NdmaFormSheet.tsx
+  frontend/src/components/PerModal.tsx
+  frontend/src/components/PortalApplicationTools.tsx
+  frontend/src/components/RequireAuth.tsx
+  frontend/src/components/Toaster.tsx
+  frontend/src/index.css
+  frontend/src/lib/ads.ts
+  frontend/src/lib/applicantForm.ts
+  frontend/src/lib/appsync.ts
+  frontend/src/lib/auth.tsx
+  frontend/src/lib/csv.ts
+  frontend/src/lib/db.ts
+  frontend/src/lib/engage.ts
+  frontend/src/lib/exportDoc.ts
+  frontend/src/lib/extract.ts
+  frontend/src/lib/filestore.ts
+  frontend/src/lib/http.ts
+  frontend/src/lib/jobData.ts
+  frontend/src/lib/jobpdf.ts
+  frontend/src/lib/parser.ts
+  frontend/src/lib/portal.ts
+  frontend/src/lib/profile.ts
+  frontend/src/lib/ratings.ts
+  frontend/src/lib/redflags.ts
+  frontend/src/lib/scorer.ts
+  frontend/src/lib/skills.ts
+  frontend/src/lib/store.ts
+  frontend/src/lib/types.ts
+  frontend/src/main.tsx
+  frontend/src/pages/AccountPage.tsx
+  frontend/src/pages/AdvertisementsPage.tsx
+  frontend/src/pages/ApplicationsPage.tsx
+  frontend/src/pages/AssistantPage.tsx
+  frontend/src/pages/candidate/CandidatePortal.tsx
+  frontend/src/pages/candidate/ProfilePage.tsx
+  frontend/src/pages/CandidateRankingPage.tsx
+  frontend/src/pages/CandidatesPage.tsx
+  frontend/src/pages/CommunicationPage.tsx
+  frontend/src/pages/CvUploadPage.tsx
+  frontend/src/pages/DashboardPage.tsx
+  frontend/src/pages/EvaluationPage.tsx
+  frontend/src/pages/HiringDashboardPage.tsx
+  frontend/src/pages/JobsPage.tsx
+  frontend/src/pages/LoginPage.tsx
+  frontend/src/pages/RegisterPage.tsx
+  frontend/src/pages/ResumeAnalysisPage.tsx
+  frontend/src/pages/SettingsPage.tsx
+  frontend/src/pages/ShortlistPage.tsx
+  frontend/src/pages/UploadResumePage.tsx
+  frontend/src/pages/UsersPage.tsx
+  frontend/src/services/api.ts
+  frontend/src/services/mockData.ts
+  frontend/src/types/index.ts
+  frontend/src/vite-env.d.ts
+  frontend/tailwind.config.js
+  frontend/tsconfig.json
+  frontend/vite.config.ts

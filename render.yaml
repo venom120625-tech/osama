@@ -1,0 +1,23 @@
+# Render Blueprint for the TalentLens backend (FastAPI).
+services:
+  - type: web
+    name: cv-pro-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: DATABASE_URL        # paste your Neon connection string in the Render dashboard
+        sync: false
+      - key: JWT_SECRET          # generated once by Render
+        generateValue: true
+      - key: GROQ_API_KEY        # AI assistant; paste a Groq key in the Render dashboard
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false

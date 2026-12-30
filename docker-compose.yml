@@ -1,0 +1,44 @@
+# Production stack. On the server: copy deploy/env.example to .env next to this file, fill it in, then
+#   docker compose up -d --build
+# Data (database, documents, logs) lives in $DATA_DIR on the host.
+name: ndma-jobs-portal
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-ndma_cv}
+      POSTGRES_USER: ${POSTGRES_USER:-ndma_cv}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes:
+      - ${DATA_DIR:-./data}/postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    user: "${APP_UID:-1000}:${APP_GID:-1000}"
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-ndma_cv}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-ndma_cv}
+      STORAGE_ROOT: /srv/storage
+    volumes:
+      - ${DATA_DIR:-./data}/NDMA_CV_SCREENING:/srv/storage
+      - ${DATA_DIR:-./data}/logs:/srv/logs
+      - ${DATA_DIR:-./data}/reports:/srv/reports
+    depends_on:
+      db:
+        condition: service_healthy
+
+  web:
+    build: ./frontend
+    restart: unless-stopped
+    ports:
+      - "${WEB_PORT:-3001}:80"
+    depends_on:
+      - backend

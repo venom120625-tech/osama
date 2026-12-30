@@ -1,0 +1,1772 @@
+{
+  "advertisement": "VACANCY ANNOUNCEMENT (id 6), announced 2026-10-03, closed 2026-10-17",
+  "prepared": "2026-11-24",
+  "how_to_use": "Proposed values for each post's criteria, keyed by post id. Merge into the existing criteria: description, weights and universityCriteria are not part of the proposal and stay as they are.",
+  "posts": {
+    "38": {
+      "post_name": "Manager Construction Engineers Management",
+      "criteria": {
+        "minExperience": 10,
+        "education": "master",
+        "degreeSubjects": [
+          "Construction Engineering Management",
+          "Construction Management",
+          "Construction Engineering",
+          "Contract Management",
+          "Project Management"
+        ],
+        "required": [
+          "Civil Engineering",
+          "Construction Management",
+          "Project Management",
+          "Contract Management",
+          "Infrastructure",
+          "Scheduling"
+        ],
+        "nice": [
+          "Disaster Management",
+          "Primavera",
+          "AutoCAD",
+          "FIDIC",
+          "PEC"
+        ],
+        "keywords": [
+          "reconstruction",
+          "rehabilitation",
+          "damage assessment",
+          "cost estimation",
+          "quality control",
+          "progress monitoring",
+          "boq",
+          "site supervision",
+          "feasibility",
+          "resilience"
+        ]
+      },
+      "subjects_added_beyond_announcement": []
+    },
+    "39": {
+      "post_name": "Manager Construction Engineering & Resilience Management",
+      "criteria": {
+        "minExperience": 10,
+        "education": "master",
+        "degreeSubjects": [
+          "Construction Engineering Management",
+          "Contract Management",
+          "Construction Management",
+          "Construction Engineering",
+          "Project Management"
+        ],
+        "required": [
+          "Construction Management",
+          "Project Management",
+          "Contract Management",
+          "Disaster Management",
+          "Structural",
+          "Infrastructure",
+          "Leadership"
+        ],
+        "nice": [
+          "BIM",
+          "Revit",
+          "Navisworks",
+          "AutoCAD",
+          "Primavera",
+          "Civil 3D",
+          "Power BI",
+          "Technical Writing"
+        ],
+        "keywords": [
+          "resilience",
+          "simulation",
+          "design review",
+          "risk assessment",
+          "seismic",
+          "retrofitting",
+          "reconstruction",
+          "etabs",
+          "climate",
+          "digital"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Project Management"
+      ]
+    },
+    "40": {
+      "post_name": "Deputy Manager - Water Resources & Flood Resilience",
+      "criteria": {
+        "minExperience": 4,
+        "education": "master",
+        "degreeSubjects": [
+          "Water Resources",
+          "Water Resource",
+          "Hydrology",
+          "Hydraulics",
+          "Hydraulic Engineering",
+          "Irrigation"
+        ],
+        "required": [
+          "Hydrology",
+          "Hydraulics",
+          "HEC-RAS",
+          "HEC-HMS",
+          "GIS",
+          "Drainage",
+          "Watershed"
+        ],
+        "nice": [
+          "SWMM",
+          "ArcGIS",
+          "QGIS",
+          "AutoCAD",
+          "Civil 3D",
+          "MIKE FLOOD",
+          "Earth Engine",
+          "Remote Sensing"
+        ],
+        "keywords": [
+          "floods",
+          "flood risk",
+          "modelling",
+          "groundwater",
+          "dam",
+          "barrages",
+          "culverts",
+          "irrigation",
+          "climate resilience",
+          "recharge",
+          "inundation"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Hydrology",
+        "Hydraulics",
+        "Hydraulic Engineering",
+        "Irrigation"
+      ]
+    },
+    "41": {
+      "post_name": "Deputy Manager - AI & Computer Vision",
+      "criteria": {
+        "minExperience": 4,
+        "education": "master",
+        "degreeSubjects": [
+          "Artificial Intelligence",
+          "Machine Learning",
+          "Computer Vision",
+          "Data Science",
+          "Computer Science"
+        ],
+        "required": [
+          "Deep Learning",
+          "Computer Vision",
+          "Object Detection",
+          "Segmentation",
+          "NLP",
+          "Python",
+          "PyTorch"
+        ],
+        "nice": [
+          "TensorFlow",
+          "YOLO",
+          "Hugging Face",
+          "FastAPI",
+          "Docker",
+          "Git",
+          "CUDA"
+        ],
+        "keywords": [
+          "image classification",
+          "opencv",
+          "imagery",
+          "deployment",
+          "cnn",
+          "transformers",
+          "api",
+          "early warning",
+          "decision support",
+          "drones"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Machine Learning",
+        "Computer Vision",
+        "Data Science",
+        "Computer Science"
+      ]
+    },
+    "42": {
+      "post_name": "Assistant Manager - BIM & Digital Infrastructure",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Architecture",
+          "Architectural",
+          "B.Arch",
+          "Civil Engineering",
+          "Construction"
+        ],
+        "required": [
+          "BIM",
+          "Revit",
+          "Navisworks",
+          "Clash Detection",
+          "AutoCAD",
+          "Digital Twin"
+        ],
+        "nice": [
+          "Civil 3D",
+          "BIM 360",
+          "InfraWorks",
+          "Dynamo",
+          "Synchro",
+          "Autodesk Certified",
+          "ISO 19650"
+        ],
+        "keywords": [
+          "take-off",
+          "design coordination",
+          "multidisciplinary",
+          "asset information",
+          "mep",
+          "lod",
+          "4d",
+          "3d modeling",
+          "as-built",
+          "shop drawings"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Civil Engineering",
+        "Construction"
+      ]
+    },
+    "43": {
+      "post_name": "General Manager (IT)",
+      "criteria": {
+        "minExperience": 16,
+        "education": "master",
+        "degreeSubjects": [
+          "Computer Science",
+          "Software Engineering",
+          "Information Technology",
+          "Computer Engineering",
+          "Computer Networking"
+        ],
+        "required": [
+          "IT Infrastructure",
+          "Networking",
+          "Network Security",
+          "Disaster Recovery",
+          "IT Strategy",
+          "Project Management",
+          "Leadership"
+        ],
+        "nice": [
+          "Helpdesk",
+          "Data Center",
+          "Virtualization",
+          "ITIL",
+          "ISO 27001",
+          "Information Security",
+          "Cloud"
+        ],
+        "keywords": [
+          "roadmap",
+          "hardware",
+          "servers",
+          "security policy",
+          "governance",
+          "it operations",
+          "digital transformation",
+          "backup",
+          "software development",
+          "it policies"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Information Technology",
+        "Computer Engineering",
+        "Computer Networking"
+      ]
+    },
+    "44": {
+      "post_name": "Assistant Manager (System Admin)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Computer Science",
+          "Information Technology",
+          "Software Engineering",
+          "Computer Engineering",
+          "Computer Networking"
+        ],
+        "required": [
+          "Windows Server",
+          "Active Directory",
+          "DNS",
+          "Virtualization",
+          "Networking",
+          "Troubleshooting",
+          "Backup"
+        ],
+        "nice": [
+          "VMware",
+          "Hyper-V",
+          "Linux",
+          "Hardware",
+          "CCNA",
+          "Video Wall",
+          "Zoom"
+        ],
+        "keywords": [
+          "system administration",
+          "servers",
+          "desktop",
+          "group policy",
+          "dhcp",
+          "monitoring",
+          "domain",
+          "video conferencing",
+          "smd",
+          "technical support",
+          "uptime"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Software Engineering",
+        "Computer Engineering",
+        "Computer Networking"
+      ]
+    },
+    "45": {
+      "post_name": "Assistant Manager (IT Ops)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Computer Science",
+          "Artificial Intelligence",
+          "Information Technology",
+          "Software Engineering",
+          "Computer Engineering",
+          "Computer Networking"
+        ],
+        "required": [
+          "Technical Support",
+          "Troubleshooting",
+          "Hardware",
+          "Networking",
+          "Windows",
+          "Maintenance"
+        ],
+        "nice": [
+          "Video Conferencing",
+          "Video Wall",
+          "SMD",
+          "Zoom",
+          "Audio",
+          "CCNA",
+          "Mobile App"
+        ],
+        "keywords": [
+          "it operations",
+          "help desk",
+          "desktop",
+          "monitoring",
+          "printers",
+          "it support",
+          "installation",
+          "lan",
+          "displays",
+          "multimedia"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Software Engineering",
+        "Computer Engineering",
+        "Computer Networking"
+      ]
+    },
+    "46": {
+      "post_name": "Assistant Manager (NWs & Comm)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Computer Science",
+          "Computer Networks",
+          "Information Technology",
+          "Computer Networking",
+          "Telecommunication",
+          "Computer Engineering",
+          "Software Engineering"
+        ],
+        "required": [
+          "Networking",
+          "Routers",
+          "Switching",
+          "Firewall",
+          "VPN",
+          "Network Security",
+          "VoIP"
+        ],
+        "nice": [
+          "CCNA",
+          "CCNP",
+          "Cisco",
+          "Cybersecurity",
+          "Video Conferencing",
+          "Patch Management",
+          "NMS"
+        ],
+        "keywords": [
+          "ospf",
+          "bgp",
+          "vlan",
+          "lan",
+          "wan",
+          "isp",
+          "qos",
+          "network monitoring",
+          "antivirus",
+          "pabx"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Telecommunication",
+        "Computer Engineering",
+        "Software Engineering"
+      ]
+    },
+    "47": {
+      "post_name": "Assistant Manager AI Dev Ops",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Artificial Intelligence",
+          "Computer Science",
+          "Software Engineering",
+          "Data Science",
+          "Information Technology"
+        ],
+        "required": [
+          "Python",
+          "Machine Learning",
+          "MLOps",
+          "DevOps",
+          "Docker",
+          "CI/CD",
+          "SQL",
+          "REST API",
+          "LLM"
+        ],
+        "nice": [
+          "Kubernetes",
+          "Git",
+          "Linux",
+          "MLflow",
+          "RAG",
+          "AWS",
+          "Azure",
+          "PyTorch"
+        ],
+        "keywords": [
+          "pipelines",
+          "deployment",
+          "generative ai",
+          "real-time",
+          "forecasting",
+          "early warning",
+          "monitoring",
+          "langchain",
+          "fastapi",
+          "tensorflow"
+        ]
+      },
+      "subjects_added_beyond_announcement": []
+    },
+    "48": {
+      "post_name": "Deputy Manager (Broadcast Operations & Playout)",
+      "criteria": {
+        "minExperience": 4,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Mass Communication",
+          "Information Technology",
+          "Computer Science",
+          "Social Sciences",
+          "Social Science",
+          "Communication",
+          "Communications",
+          "Media",
+          "Journalism",
+          "Sociology",
+          "Political Science",
+          "Economics",
+          "Anthropology",
+          "Psychology",
+          "Social Work",
+          "Gender Studies",
+          "Peace and Conflict Studies",
+          "Software Engineering"
+        ],
+        "required": [
+          "Broadcast",
+          "MCR",
+          "Playout",
+          "Transmission",
+          "Live Streaming",
+          "Production",
+          "Television"
+        ],
+        "nice": [
+          "OTT",
+          "PCR",
+          "Control Room",
+          "Outside Broadcast",
+          "Encoding",
+          "Ingest",
+          "vMix",
+          "Video Editing"
+        ],
+        "keywords": [
+          "broadcasting",
+          "tv",
+          "channel",
+          "on-air",
+          "newsroom",
+          "live",
+          "studio",
+          "scheduling",
+          "satellite",
+          "news"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Communication",
+        "Communications",
+        "Media",
+        "Journalism",
+        "Sociology",
+        "Political Science",
+        "Economics",
+        "Anthropology",
+        "Psychology",
+        "Social Work",
+        "Gender Studies",
+        "Peace and Conflict Studies",
+        "Software Engineering"
+      ]
+    },
+    "49": {
+      "post_name": "Assistant Manager (Graphic, Animation and Visualization)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Mass Communication",
+          "Information Technology",
+          "Computer Science",
+          "Social Sciences",
+          "Social Science",
+          "Communication",
+          "Media",
+          "Graphic Design",
+          "Animation",
+          "Multimedia",
+          "Fine Arts",
+          "Sociology",
+          "Political Science",
+          "Economics",
+          "Anthropology",
+          "Psychology",
+          "Social Work",
+          "Gender Studies",
+          "Peace and Conflict Studies",
+          "Software Engineering"
+        ],
+        "required": [
+          "Motion Graphics",
+          "Animation",
+          "Graphic Design",
+          "Infographics",
+          "VFX",
+          "Compositing",
+          "Video Editing"
+        ],
+        "nice": [
+          "After Effects",
+          "Premiere",
+          "Photoshop",
+          "Illustrator",
+          "Blender",
+          "Cinema 4D",
+          "Maya",
+          "Storyboarding"
+        ],
+        "keywords": [
+          "keyframe",
+          "lower thirds",
+          "branding",
+          "typography",
+          "explainers",
+          "data visualization",
+          "broadcast",
+          "3d",
+          "visual identity",
+          "rendering"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Communication",
+        "Media",
+        "Graphic Design",
+        "Animation",
+        "Multimedia",
+        "Fine Arts",
+        "Sociology",
+        "Political Science",
+        "Economics",
+        "Anthropology",
+        "Psychology",
+        "Social Work",
+        "Gender Studies",
+        "Peace and Conflict Studies",
+        "Software Engineering"
+      ]
+    },
+    "50": {
+      "post_name": "Deputy Manager (Emerging Technologies & Innovation)",
+      "criteria": {
+        "minExperience": 4,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Computer Science",
+          "Artificial Intelligence",
+          "Data Science",
+          "Software Engineering",
+          "Computer Engineering",
+          "Information Technology",
+          "Robotics",
+          "Geoinformatics",
+          "Geo Informatics"
+        ],
+        "required": [
+          "Artificial Intelligence",
+          "Machine Learning",
+          "IoT",
+          "Digital Twin",
+          "Robotics",
+          "Research",
+          "Digital Transformation"
+        ],
+        "nice": [
+          "Disaster Management",
+          "UAV",
+          "Cloud",
+          "Data Science",
+          "Automation",
+          "GIS",
+          "Climate Change"
+        ],
+        "keywords": [
+          "prototype",
+          "pilot",
+          "innovation",
+          "roadmap",
+          "use cases",
+          "startups",
+          "interoperability",
+          "emerging technologies",
+          "decision support",
+          "partnerships"
+        ]
+      },
+      "subjects_added_beyond_announcement": []
+    },
+    "51": {
+      "post_name": "Assistant Manager (Artificial Intelligence & Data Science)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Artificial Intelligence",
+          "Data Science",
+          "Computer Science",
+          "Software Engineering",
+          "Statistics",
+          "Computational Science",
+          "Computational Sciences"
+        ],
+        "required": [
+          "Python",
+          "Machine Learning",
+          "Artificial Intelligence",
+          "Data Science",
+          "Data Analysis",
+          "LLM",
+          "NLP",
+          "SQL",
+          "Statistics"
+        ],
+        "nice": [
+          "RAG",
+          "Deep Learning",
+          "Computer Vision",
+          "Power BI",
+          "Pandas",
+          "GIS",
+          "Time Series",
+          "REST API"
+        ],
+        "keywords": [
+          "predictive",
+          "dashboards",
+          "data engineering",
+          "validation",
+          "data quality",
+          "governance",
+          "prototype",
+          "chatbot",
+          "climate",
+          "geospatial"
+        ]
+      },
+      "subjects_added_beyond_announcement": []
+    },
+    "52": {
+      "post_name": "Assistant Manager (Humanitarian Coordination & Partnerships)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Disaster Management",
+          "International Relations",
+          "IR",
+          "Humanitarian",
+          "Development Studies",
+          "Public Administration",
+          "MPA",
+          "Social Sciences",
+          "Social Science",
+          "Public Administr",
+          "Disaster Risk Management",
+          "Sociology",
+          "Political Science",
+          "Economics",
+          "Anthropology",
+          "Psychology",
+          "Social Work",
+          "Gender Studies",
+          "Peace and Conflict Studies"
+        ],
+        "required": [
+          "Humanitarian",
+          "Coordination",
+          "Stakeholder Engagement",
+          "Disaster Management",
+          "Emergency Response",
+          "Partnerships",
+          "Report Writing"
+        ],
+        "nice": [
+          "United Nations",
+          "NGOs",
+          "Donor",
+          "Development Cooperation",
+          "Workshops",
+          "Relief"
+        ],
+        "keywords": [
+          "development partners",
+          "situation reports",
+          "minutes",
+          "delegations",
+          "resilience",
+          "database",
+          "mou",
+          "follow-up",
+          "liaison"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Disaster Risk Management",
+        "Sociology",
+        "Political Science",
+        "Economics",
+        "Anthropology",
+        "Psychology",
+        "Social Work",
+        "Gender Studies",
+        "Peace and Conflict Studies"
+      ]
+    },
+    "53": {
+      "post_name": "Manager - (NGT)",
+      "criteria": {
+        "minExperience": 10,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Data Science",
+          "Climate Change",
+          "Environmental Sciences",
+          "Environmental Science",
+          "Computer Science",
+          "Earth Sciences",
+          "Earth Science"
+        ],
+        "required": [
+          "Python",
+          "R",
+          "SQL",
+          "Data Analysis",
+          "Statistics",
+          "GIS",
+          "Research",
+          "Climate Change"
+        ],
+        "nice": [
+          "Artificial Intelligence",
+          "Disaster Management",
+          "Data Visualization",
+          "Remote Sensing",
+          "Leadership",
+          "Technical Writing",
+          "Power BI"
+        ],
+        "keywords": [
+          "policy briefs",
+          "publications",
+          "journal",
+          "climate science",
+          "geospatial",
+          "knowledge products",
+          "research projects",
+          "emerging technologies",
+          "universities",
+          "supervision"
+        ]
+      },
+      "subjects_added_beyond_announcement": []
+    },
+    "54": {
+      "post_name": "Deputy Manager (NGT)",
+      "criteria": {
+        "minExperience": 4,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "GIS",
+          "Remote Sensing",
+          "Space Science",
+          "Computer Science",
+          "Artificial Intelligence",
+          "Data Science",
+          "Information Technology",
+          "Engineering",
+          "Disaster Management",
+          "Environmental Science",
+          "Environmental Sciences",
+          "Geographic Information",
+          "Geographic Inform",
+          "Geoinformatics"
+        ],
+        "required": [
+          "Artificial Intelligence",
+          "Data Analysis",
+          "GIS",
+          "Remote Sensing",
+          "Disaster Management",
+          "Research",
+          "Coordination"
+        ],
+        "nice": [
+          "Machine Learning",
+          "Python",
+          "Technical Writing",
+          "Digital Transformation",
+          "Dashboard",
+          "Early Warning",
+          "Power BI"
+        ],
+        "keywords": [
+          "concept notes",
+          "proposals",
+          "capacity building",
+          "collaboration",
+          "universities",
+          "drr",
+          "presentations",
+          "project coordination"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Geoinformatics"
+      ]
+    },
+    "55": {
+      "post_name": "Assistant Manager - (NGT)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Computer Science",
+          "Artificial Intelligence",
+          "Data Science",
+          "Information Technology",
+          "GIS",
+          "Remote Sensing",
+          "Engineering",
+          "Disaster Management",
+          "Environmental Science",
+          "Environmental Sciences",
+          "Geographic Information",
+          "Geographic Inform",
+          "Geoinformatics"
+        ],
+        "required": [
+          "Data Analysis",
+          "GIS",
+          "Machine Learning",
+          "Database",
+          "Data Visualization",
+          "Disaster Management",
+          "Research"
+        ],
+        "nice": [
+          "Python",
+          "Remote Sensing",
+          "Power BI",
+          "Excel",
+          "SQL",
+          "Climate Change",
+          "Communication"
+        ],
+        "keywords": [
+          "meteorological",
+          "geospatial",
+          "dashboards",
+          "datasets",
+          "technical reports",
+          "progress reports",
+          "workshops",
+          "seminars",
+          "documentation",
+          "drr"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Geoinformatics"
+      ]
+    },
+    "56": {
+      "post_name": "Assistant Manager (Procurement)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Supply Chain Management",
+          "Supply Chain",
+          "Business Administration",
+          "Public Administration",
+          "Management Sciences",
+          "Management Science",
+          "BBA",
+          "MBA",
+          "MPA",
+          "Business Administr",
+          "Public Administr",
+          "Procurement"
+        ],
+        "required": [
+          "Procurement",
+          "PPRA",
+          "Bidding",
+          "Tenders",
+          "Purchase",
+          "Supply Chain",
+          "Vendors"
+        ],
+        "nice": [
+          "e-PADS",
+          "ERP",
+          "Excel",
+          "Inventory",
+          "Auditing",
+          "Budget",
+          "Contracts"
+        ],
+        "keywords": [
+          "rfqs",
+          "purchase orders",
+          "quotations",
+          "specifications",
+          "invoices",
+          "comparative statement",
+          "bid security",
+          "procurement plan",
+          "stores",
+          "tendering"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Procurement"
+      ]
+    },
+    "57": {
+      "post_name": "Assistant Manager (Finance/ PPS - 7)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Accounting",
+          "Finance",
+          "Commerce",
+          "B.Com",
+          "M.Com",
+          "BCom",
+          "MCom",
+          "Business Administration",
+          "Accountancy",
+          "Business Administr"
+        ],
+        "required": [
+          "Accounting",
+          "Budget",
+          "Reconciliation",
+          "Financial Reporting",
+          "Auditing",
+          "Excel",
+          "Ledger"
+        ],
+        "nice": [
+          "ACCA",
+          "ICMA",
+          "CMA",
+          "AGPR",
+          "DDO",
+          "SAP",
+          "Public Sector"
+        ],
+        "keywords": [
+          "cash book",
+          "vouchers",
+          "expenditure",
+          "assignment account",
+          "financial statements",
+          "payments",
+          "liabilities",
+          "audit observations",
+          "bills",
+          "payroll"
+        ]
+      },
+      "subjects_added_beyond_announcement": []
+    },
+    "58": {
+      "post_name": "Operator (HVAC & Lift)",
+      "criteria": {
+        "minExperience": 5,
+        "education": "none",
+        "degreeSubjects": [],
+        "required": [
+          "HVAC",
+          "Lift",
+          "Elevator",
+          "DAE",
+          "Maintenance",
+          "Chiller"
+        ],
+        "nice": [
+          "Electrical",
+          "Mechanical",
+          "Facility Management",
+          "Firefighting",
+          "Fire Suppression",
+          "Air Conditioning"
+        ],
+        "keywords": [
+          "ahu",
+          "refrigeration",
+          "compressor",
+          "preventive maintenance",
+          "fire alarm",
+          "sprinkler",
+          "escalator",
+          "generator",
+          "technician",
+          "fire fighting"
+        ]
+      },
+      "subjects_added_beyond_announcement": []
+    },
+    "59": {
+      "post_name": "Manager (Operations - NGT)",
+      "criteria": {
+        "minExperience": 10,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Computer Science",
+          "Information Technology",
+          "Artificial Intelligence",
+          "Data Science",
+          "GIS",
+          "Geoinformatics",
+          "Remote Sensing",
+          "Disaster Management",
+          "Geographic Information",
+          "Geo Informatics",
+          "Geographic Inform",
+          "Software Engineering"
+        ],
+        "required": [
+          "GIS",
+          "Remote Sensing",
+          "Artificial Intelligence",
+          "Machine Learning",
+          "Data Analysis",
+          "Disaster Management",
+          "Early Warning",
+          "Leadership"
+        ],
+        "nice": [
+          "Python",
+          "Dashboard",
+          "Predictive Analytics",
+          "Automation",
+          "Weather",
+          "Environmental",
+          "Project Management"
+        ],
+        "keywords": [
+          "situational awareness",
+          "decision support",
+          "geospatial",
+          "satellite imagery",
+          "hazards",
+          "damage assessment",
+          "alerts",
+          "disaster response",
+          "relief",
+          "mapping"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Software Engineering"
+      ]
+    },
+    "60": {
+      "post_name": "Deputy Manager - Logistics (NGT)",
+      "criteria": {
+        "minExperience": 4,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Logistics",
+          "Supply Chain",
+          "Industrial Engineering",
+          "Computer Science",
+          "Information Technology",
+          "Data Science",
+          "GIS",
+          "Geoinformatics",
+          "Engineering",
+          "Business Administration",
+          "BBA",
+          "MBA",
+          "Geographic Information",
+          "Geo Informatics",
+          "Business Administr",
+          "Geographic Inform"
+        ],
+        "required": [
+          "Logistics",
+          "Supply Chain",
+          "Inventory",
+          "ERP",
+          "WMS",
+          "Dashboard",
+          "Data Analysis",
+          "Automation"
+        ],
+        "nice": [
+          "TMS",
+          "UAT",
+          "GIS",
+          "Power BI",
+          "SQL",
+          "Fleet",
+          "Workflow"
+        ],
+        "keywords": [
+          "warehouse",
+          "transport",
+          "dispatch",
+          "replenishment",
+          "stock",
+          "consignment",
+          "tracking",
+          "data quality",
+          "delivery",
+          "reporting"
+        ]
+      },
+      "subjects_added_beyond_announcement": []
+    },
+    "61": {
+      "post_name": "Assistant Manager Logistics NGT (Smart Warehousing & Inventory)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Logistics",
+          "Supply Chain",
+          "Industrial Engineering",
+          "Computer Science",
+          "Information Technology",
+          "Data Science",
+          "Engineering",
+          "GIS",
+          "Geoinformatics",
+          "Geographic Information",
+          "Geo Informatics",
+          "Geographic Inform"
+        ],
+        "required": [
+          "Warehouse",
+          "Inventory",
+          "Supply Chain",
+          "Logistics",
+          "WMS",
+          "Dashboard",
+          "Data Analysis"
+        ],
+        "nice": [
+          "Barcode",
+          "RFID",
+          "IoT",
+          "CCTV",
+          "AutoCAD",
+          "Power BI",
+          "Demand Forecasting",
+          "ERP"
+        ],
+        "keywords": [
+          "fifo",
+          "fefo",
+          "picking",
+          "dispatch",
+          "stock",
+          "layout",
+          "qr code",
+          "reconciliation",
+          "sensors",
+          "relief"
+        ]
+      },
+      "subjects_added_beyond_announcement": []
+    },
+    "62": {
+      "post_name": "Assistant Manager (Operations Coordination - GRH)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Disaster Management",
+          "Development Studies",
+          "International Relations",
+          "IR",
+          "Public Administration",
+          "MPA",
+          "Environmental Sciences",
+          "Environmental Science",
+          "Geography",
+          "Social Sciences",
+          "Social Science",
+          "Public Administr",
+          "Disaster Risk Management",
+          "Sociology",
+          "Political Science",
+          "Economics",
+          "Anthropology",
+          "Psychology",
+          "Social Work",
+          "Gender Studies",
+          "Peace and Conflict Studies"
+        ],
+        "required": [
+          "Disaster Management",
+          "Coordination",
+          "Contingency",
+          "Emergency Response",
+          "Situation Reports",
+          "Report Writing",
+          "Information Management"
+        ],
+        "nice": [
+          "PDMA",
+          "DDMA",
+          "GIS",
+          "Excel",
+          "Data Collection",
+          "Humanitarian",
+          "Stakeholder Engagement"
+        ],
+        "keywords": [
+          "briefs",
+          "sitrep",
+          "response plan",
+          "preparedness",
+          "early warning",
+          "dissemination",
+          "data management",
+          "information sharing",
+          "verification",
+          "lessons learned"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Disaster Risk Management",
+        "Sociology",
+        "Political Science",
+        "Economics",
+        "Anthropology",
+        "Psychology",
+        "Social Work",
+        "Gender Studies",
+        "Peace and Conflict Studies"
+      ]
+    },
+    "63": {
+      "post_name": "Deputy Manager (Risk Finance - NGT)",
+      "criteria": {
+        "minExperience": 4,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Finance",
+          "Economics",
+          "Financial Engineering",
+          "Actuarial Science",
+          "Data Science",
+          "Computational Finance",
+          "Climate Change",
+          "Disaster Management"
+        ],
+        "required": [
+          "Risk Finance",
+          "Insurance",
+          "Climate Finance",
+          "FinTech",
+          "Economics",
+          "Financial Modeling",
+          "Risk Management"
+        ],
+        "nice": [
+          "Parametric",
+          "Python",
+          "R",
+          "Excel",
+          "GIS",
+          "Green Climate Fund",
+          "Proposal",
+          "Stakeholder Engagement"
+        ],
+        "keywords": [
+          "catastrophe",
+          "index-based",
+          "contingent",
+          "concept note",
+          "cost-benefit",
+          "blended finance",
+          "exposure",
+          "reinsurance",
+          "world bank",
+          "climate"
+        ]
+      },
+      "subjects_added_beyond_announcement": []
+    },
+    "64": {
+      "post_name": "Assistant Manager (Risk Finance - NGT)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Finance",
+          "Economics",
+          "Data Science",
+          "Actuarial Science",
+          "Environmental Science",
+          "Environmental Sciences",
+          "Climate Change",
+          "Disaster Management"
+        ],
+        "required": [
+          "Finance",
+          "Economics",
+          "Data Analysis",
+          "Python",
+          "R",
+          "Excel",
+          "Risk Finance"
+        ],
+        "nice": [
+          "GIS",
+          "Remote Sensing",
+          "Insurance",
+          "Climate Finance",
+          "Dashboard",
+          "Data Visualization",
+          "Stata"
+        ],
+        "keywords": [
+          "hazards",
+          "exposure",
+          "loss",
+          "data cleaning",
+          "parametric",
+          "cost-benefit",
+          "concept note",
+          "climate",
+          "econometrics",
+          "trigger"
+        ]
+      },
+      "subjects_added_beyond_announcement": []
+    },
+    "65": {
+      "post_name": "Deputy Manager - GRH (Coordination & Mobilization)",
+      "criteria": {
+        "minExperience": 4,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Project Management",
+          "Disaster Risk Management",
+          "Emergency Management",
+          "Business Studies",
+          "Business Administration",
+          "Public Policy",
+          "Development Studies",
+          "BBA",
+          "MBA",
+          "Business Administr",
+          "Disaster Management"
+        ],
+        "required": [
+          "Mobilization",
+          "Coordination",
+          "Disaster Management",
+          "Project Management",
+          "Stakeholder Engagement",
+          "CSR",
+          "Private Sector"
+        ],
+        "nice": [
+          "Humanitarian",
+          "Data Collection",
+          "Preparedness",
+          "Partnerships",
+          "Donor",
+          "Policy Development"
+        ],
+        "keywords": [
+          "corporate social responsibility",
+          "chamber of commerce",
+          "development partners",
+          "relief",
+          "recovery",
+          "in-kind",
+          "un agencies",
+          "fundraising",
+          "logistics",
+          "ngos"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Disaster Management"
+      ]
+    },
+    "66": {
+      "post_name": "Deputy Manager - (NGT)",
+      "criteria": {
+        "minExperience": 4,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Information Technology",
+          "Artificial Intelligence",
+          "Computer Science",
+          "Data Science",
+          "Project Management",
+          "Development Studies",
+          "Software Engineering"
+        ],
+        "required": [
+          "Artificial Intelligence",
+          "Machine Learning",
+          "Dashboard",
+          "Portals",
+          "Data Management",
+          "Project Management",
+          "Disaster Management"
+        ],
+        "nice": [
+          "Python",
+          "Power BI",
+          "SQL",
+          "Predictive",
+          "Web Development",
+          "Animation",
+          "Data Governance"
+        ],
+        "keywords": [
+          "registry",
+          "csr",
+          "decision support",
+          "data collection",
+          "integration",
+          "best practices",
+          "platforms",
+          "forecasting",
+          "lessons learned",
+          "interoperability"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Software Engineering"
+      ]
+    },
+    "67": {
+      "post_name": "Assistant Manager - (NGT Platform & Analytics)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Information Technology",
+          "Artificial Intelligence",
+          "Computer Science",
+          "Data Science",
+          "Project Management",
+          "Development Studies",
+          "Software Engineering"
+        ],
+        "required": [
+          "Data Analysis",
+          "Visualization",
+          "Dashboard",
+          "SQL",
+          "Python",
+          "Power BI",
+          "NLP"
+        ],
+        "nice": [
+          "LLM",
+          "Excel",
+          "Tableau",
+          "Automation",
+          "Disaster Management",
+          "Early Warning"
+        ],
+        "keywords": [
+          "reporting",
+          "gap analysis",
+          "datasets",
+          "analytics",
+          "best practices",
+          "insights",
+          "search"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Software Engineering"
+      ]
+    },
+    "68": {
+      "post_name": "Deputy Manager (UN)",
+      "criteria": {
+        "minExperience": 6,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Development Studies",
+          "Disaster Risk Management",
+          "Earth Sciences",
+          "Earth Science",
+          "Disaster Management",
+          "Geography",
+          "GIS",
+          "Remote Sensing",
+          "Environmental Sciences",
+          "Environmental Science",
+          "Geographic Inform"
+        ],
+        "required": [
+          "GIS",
+          "Spatial Analysis",
+          "Mapping",
+          "Coordination",
+          "Disaster Management",
+          "Knowledge Management",
+          "United Nations"
+        ],
+        "nice": [
+          "ArcGIS",
+          "QGIS",
+          "Remote Sensing",
+          "Dashboard",
+          "E-Learning",
+          "Artificial Intelligence",
+          "Capacity Building"
+        ],
+        "keywords": [
+          "un agencies",
+          "undp",
+          "unicef",
+          "wfp",
+          "unhcr",
+          "ocha",
+          "iom",
+          "fao",
+          "technical assistance",
+          "geospatial",
+          "portals",
+          "visualization"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Disaster Management",
+        "Geography",
+        "GIS",
+        "Remote Sensing",
+        "Environmental Sciences",
+        "Environmental Science",
+        "Geographic Inform"
+      ]
+    },
+    "69": {
+      "post_name": "Assistant Manager (UN)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Development Studies",
+          "Disaster Risk Management",
+          "Earth Sciences",
+          "Earth Science",
+          "Disaster Management",
+          "International Relations",
+          "IR",
+          "Environmental Sciences",
+          "Environmental Science"
+        ],
+        "required": [
+          "Coordination",
+          "Database",
+          "Data Analysis",
+          "Dashboard",
+          "Report Writing",
+          "Disaster Management",
+          "Knowledge Management"
+        ],
+        "nice": [
+          "Artificial Intelligence",
+          "Power BI",
+          "Excel",
+          "E-Learning",
+          "United Nations",
+          "Presentations",
+          "GIS"
+        ],
+        "keywords": [
+          "un agencies",
+          "undp",
+          "unicef",
+          "wfp",
+          "unhcr",
+          "ocha",
+          "iom",
+          "focal person",
+          "repository",
+          "knowledge products",
+          "data collection",
+          "validation",
+          "briefs"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Disaster Management",
+        "International Relations",
+        "IR",
+        "Environmental Sciences",
+        "Environmental Science"
+      ]
+    },
+    "70": {
+      "post_name": "Assistant Manager (I/NGOs)",
+      "criteria": {
+        "minExperience": 0,
+        "education": "bachelor",
+        "degreeSubjects": [
+          "Development Studies",
+          "International Relations",
+          "IR",
+          "Disaster Risk Management",
+          "Social Sciences",
+          "Social Science",
+          "Public Policy",
+          "Disaster Management",
+          "Sociology",
+          "Political Science",
+          "Economics",
+          "Anthropology",
+          "Psychology",
+          "Social Work",
+          "Gender Studies",
+          "Peace and Conflict Studies"
+        ],
+        "required": [
+          "Coordination",
+          "Information Management",
+          "Humanitarian",
+          "Database",
+          "Disaster Management",
+          "NGOs",
+          "Monitoring"
+        ],
+        "nice": [
+          "Artificial Intelligence",
+          "GIS",
+          "Excel",
+          "Power BI",
+          "Data Analysis",
+          "KoboToolbox",
+          "M&E"
+        ],
+        "keywords": [
+          "ingos",
+          "beneficiaries",
+          "humanitarian assistance",
+          "donor",
+          "project monitoring",
+          "gap analysis",
+          "best practices",
+          "lessons learned",
+          "registration",
+          "portals"
+        ]
+      },
+      "subjects_added_beyond_announcement": [
+        "Disaster Management",
+        "Sociology",
+        "Political Science",
+        "Economics",
+        "Anthropology",
+        "Psychology",
+        "Social Work",
+        "Gender Studies",
+        "Peace and Conflict Studies"
+      ]
+    }
+  }
+}
